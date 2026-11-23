@@ -73,7 +73,7 @@ At the default local setting, the reported offline test caught **67.5% of hand-b
 
 ## Install
 
-`uv tool install realstop` or `pipx install realstop` gives you the `realstop` command. From a clone, use `uv tool install .`. `bash install.sh` also works. It installs the package (uv, else pipx, else `pip install --user`) and runs `realstop setup`. It also accepts the flags `--judge`, `--strength`, `--pause`, `--resume`, `--diagnose`, `--uninstall` and `--keep-server`, and maps them to the commands below.
+`uv tool install realstop` or `pipx install realstop` gives you the `realstop` command. With Homebrew, `brew install abe238/tap/realstop` does the same. From a clone, use `uv tool install .`. `bash install.sh` also works. It installs the package (uv, else pipx, else `pip install --user`) and runs `realstop setup`. It also accepts the flags `--judge`, `--strength`, `--pause`, `--resume`, `--diagnose`, `--uninstall` and `--keep-server`, and maps them to the commands below.
 
 ```bash
 realstop setup                  # first-time install; asks which judge (1 local model, 2 cloud decision model, 3 rules); safe to re-run
